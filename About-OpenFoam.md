@@ -2,7 +2,7 @@
 [https://www.cfd-china.com/topic/3709/%E5%85%B3%E4%BA%8Eforcecoeffs%E7%9A%84%E4%B8%80%E7%82%B9%E9%97%AE%E9%A2%98/2](url)
 
 2. pimpleFoam vs simpleFoam vs pisoFoam vs icoFoam
-* icoFoam is **transient **solver for **incompressible, laminar flow of Newtonian fluids.**
+* icoFoam is **transient** solver for **incompressible, laminar flow of Newtonian fluids.**
 
 * pimpleFoam is **large time-step transient** solver for **incompressible, flow using the PIMPLE(merged PISO-SIMPLE) algorithm.**
 
